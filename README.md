@@ -1,5 +1,4 @@
 # JsPlusClient
-# JsPlusClient
 
 A Free, Open-sourced Minecraft QoL modification dedicated to
 Hypixel SkyBlock.
