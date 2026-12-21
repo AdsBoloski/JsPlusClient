@@ -1,17 +1,36 @@
 # JsPlusClient
-Description: 
+# JsPlusClient
 
-Minecraft QOL mod dedicated to Hypixel Skyblock
+A Free, Open-sourced Minecraft QoL modification dedicated to
+Hypixel SkyBlock.
 
+## Features
 
-Attribution
+Coming Soon...
+
+## Requirements
+
+- Minecraft: Java 26.3 or higher
+- Mod Loader: Fabric
+- Dependencies: **Fabric API** & **Fabric Language Kotlin**
+
+## Installation
+
+1. Download the latest release.
+2. Place the JAR in your mods folder.
+3. Launch Minecraft.
+
+## Screenshots
+
+Coming soon...
+
+## Attribution
 
 This project is licensed under the MIT License.
 
-You are free to use, modify, and redistribute this project's source code, including in other projects.
+If your project incorporates substantial portions
+of this project's source code, please provide
+credit and link to the original repository.
 
-If your project incorporates substantial portions of this project's source code, please provide appropriate credit by linking to the original repository:
-
-Original Project: [JsPlusClient](https://github.com/AdsBoloski/JsPlusClient/tree/main)
-
-Please retain the original copyright notice and MIT License when redistributing substantial portions of the source code.
+Original Project:
+[JsPlusClient](https://github.com/AdsBoloski/JsPlusClient)
